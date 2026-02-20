@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KREM nailbar - Estética y Bienestar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+    <style>
+        :root {
+            --primary: #D4AF37;
+            --secondary: #2C2C2C;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .bg-primary { background-color: var(--primary); }
+        .text-primary { color: var(--primary); }
+        .border-primary { border-color: var(--primary); }
+    </style>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-tight text-gray-900">KREM nailbar</div>
+            <div class="hidden md:flex gap-8 text-sm font-medium">
+                <a href="#servicios" class="hover:text-primary transition-colors">Servicios</a>
+                <a href="#galeria" class="hover:text-primary transition-colors">Galería</a>
+                <a href="#nosotros" class="hover:text-primary transition-colors">Sobre Nosotros</a>
+            </div>
+            <a href="https://wa.me/34695556231" class="bg-primary text-white px-6 py-3 rounded-full text-sm font-bold hover:scale-105 transition-transform">Reservar Cita</a>
+        </div>
+    </nav>
+
+    <section class="pt-40 pb-20 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-primary font-bold tracking-widest uppercase text-xs mb-4 block">Experiencia de Bienestar</span>
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 text-gray-900 leading-tight">Experimente la elegancia en cada uña</h1>
+                <p class="text-lg text-gray-600 mb-10 leading-relaxed border-l-4 border-primary pl-6">Manicura y pedicura de lujo en el corazón de Barcelona</p>
+                <div class="flex gap-4">
+                    <a href="https://wa.me/34695556231" class="bg-primary text-white px-8 py-4 rounded-full font-bold shadow-lg shadow-primary/20 hover:shadow-primary/40 transition-shadow">Reservar cita</a>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="absolute -inset-4 bg-primary/10 rounded-full blur-3xl"></div>
+                <img src="https://images.unsplash.com/photo-1544161515-4ae6ce6db874?w=1000" alt="Beauty" class="relative rounded-3xl shadow-2xl">
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="py-24 bg-gray-50 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-gray-900">Nuestros Servicios</h2>
+                <div class="h-1 w-20 bg-primary mx-auto rounded-full"></div>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+        <div class="p-8 rounded-2xl bg-white shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+            <div class="text-3xl mb-4">manicure</div>
+            <h3 class="text-xl font-bold mb-2 text-gray-900">Manicura Clásica</h3>
+            <p class="text-gray-600 mb-4">Tratamiento básico de uñas, cutículas y esmalte en color a elección</p>
+            <span class="text-sm font-bold tracking-widest uppercase py-1 px-3 bg-gray-50 rounded-full text-gray-400">desde 25€</span>
+        </div>
+        <div class="p-8 rounded-2xl bg-white shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+            <div class="text-3xl mb-4">pedicure</div>
+            <h3 class="text-xl font-bold mb-2 text-gray-900">Pedicura de Lujo</h3>
+            <p class="text-gray-600 mb-4">Cuidado completo de pies, incluyendo exfoliación, masaje y esmalte premium</p>
+            <span class="text-sm font-bold tracking-widest uppercase py-1 px-3 bg-gray-50 rounded-full text-gray-400">desde 35€</span>
+        </div>
+        <div class="p-8 rounded-2xl bg-white shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+            <div class="text-3xl mb-4">nail-art</div>
+            <h3 class="text-xl font-bold mb-2 text-gray-900">Diseños Exclusivos</h3>
+            <p class="text-gray-600 mb-4">Decoración de uñas con técnicas vanguardistas y motivos a medida</p>
+            <span class="text-sm font-bold tracking-widest uppercase py-1 px-3 bg-gray-50 rounded-full text-gray-400">desde 40€</span>
+        </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="py-24 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-gray-900">Nuestra Esencia</h2>
+                <p class="text-gray-500 italic lowercase tracking-wider">Capturas directas de nuestro centro</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                
+        <div class="aspect-square rounded-xl overflow-hidden shadow-sm">
+            <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800" alt="Gallery photo" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+        </div>
+        <div class="aspect-square rounded-xl overflow-hidden shadow-sm">
+            <img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=800" alt="Gallery photo" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+        </div>
+        <div class="aspect-square rounded-xl overflow-hidden shadow-sm">
+            <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=800" alt="Gallery photo" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+        </div>
+        <div class="aspect-square rounded-xl overflow-hidden shadow-sm">
+            <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=800" alt="Gallery photo" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+        </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="nosotros" class="py-24 bg-primary text-white px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-8 italic">Belleza y Calidad en cada Detalle</h2>
+            <div class="text-xl leading-relaxed opacity-90 font-light prose prose-invert">
+                En KREM Nailbar, nos enorgullecemos de ofrecer una experiencia de lujo en manicura y pedicura. Nuestro equipo de expertos utiliza productos de la más alta calidad para brindar un cuidado profesional y personalizado a cada uno de nuestros clientes.
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-gray-100 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:row justify-between items-center gap-8">
+            <div class="text-xl font-bold">KREM nailbar</div>
+            <div class="text-gray-400 text-sm">© 2026 KREM nailbar - Propuesta by Nexora</div>
+            <div class="flex gap-6">
+                <a href="#" class="text-gray-400 hover:text-primary transition-colors">Instagram</a>
+                <a href="https://wa.me/34695556231" class="text-gray-400 hover:text-primary transition-colors">WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

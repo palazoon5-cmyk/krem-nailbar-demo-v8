@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Manicura Clásica",
+    "description": "Tratamiento básico de uñas, cutículas y esmalte en color a elección",
+    "price_range": "desde 25€",
+    "icon": "manicure"
+  },
+  {
+    "name": "Pedicura de Lujo",
+    "description": "Cuidado completo de pies, incluyendo exfoliación, masaje y esmalte premium",
+    "price_range": "desde 35€",
+    "icon": "pedicure"
+  },
+  {
+    "name": "Diseños Exclusivos",
+    "description": "Decoración de uñas con técnicas vanguardistas y motivos a medida",
+    "price_range": "desde 40€",
+    "icon": "nail-art"
+  }
+]
